@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "SkyUtility",
   "description": "Hypixel Skyblock QoL mod by Trilleo",
-  "authors": [Trilleo],
+  "authors": ["Trilleo"],
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/skyutility/icon.png",
