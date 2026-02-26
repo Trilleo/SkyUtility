@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "skyutility",
+  "version": "${version}",
+  "name": "SkyUtility",
+  "description": "Hypixel Skyblock QoL mod by Trilleo",
+  "authors": [Trilleo],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/skyutility/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.trilleo.skyutility.client.SkyutilityDataGenerator"
+    ],
+    "client": [
+      "net.trilleo.skyutility.client.SkyutilityClient"
+    ],
+    "main": [
+      "net.trilleo.skyutility.Skyutility"
+    ]
+  },
+  "mixins": [
+    "skyutility.mixins.json",
+    {
+      "config": "skyutility.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
